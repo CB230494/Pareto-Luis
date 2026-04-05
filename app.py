@@ -34,7 +34,7 @@ from reportlab.platypus import (
 from reportlab.platypus.flowables import KeepTogether
 
 # ----------------- CONFIG (Google Sheets) -----------------
-SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/1aIyU2hPQHCUgvd-Jtp4pV6sxsqff5uouysdjjpKX8Qg/edit?gid=0#gid=0"
+SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/10n0xVAvmvJcCa22pTexiXsjU4Niaw6yERCUQ8bXCxjs/edit?gid=0#gid=0"
 
 WS_PARETOS = "Paretos"
 
@@ -63,7 +63,6 @@ plt.rcParams.update({
     "axes.grid": True,
     "grid.alpha": 0.25,
 })
-
 # ============================================================================
 # ============================== PARTE 2/12 =================================
 # =========================== Catálogo desde Excel ===========================
